@@ -133,6 +133,7 @@ Official integrations are maintained by companies building production ready MCP 
 - **[Firecrawl](https://github.com/mendableai/firecrawl-mcp-server)** - Extract web data with [Firecrawl](https://firecrawl.dev)
 - **[Fireproof](https://github.com/fireproof-storage/mcp-database-server)** - Immutable ledger database with live synchronization
 - **[FlyonUI](https://github.com/themeselection/flyonui-mcp)** - Build modern, production-ready UI blocks, components, and landing pages in minutes.
+- **[Football Charts](https://github.com/ddevetak/footballcharts-mcp)** - Football statistics for 93 leagues - tables, results, fixtures, model probabilities, goal-timing distributions and daily Monte Carlo season projections. Covers lower divisions and women's leagues. Hosted endpoint or `npx -y footballcharts-mcp`.
 - **[Fulcra Context](https://github.com/fulcradynamics/fulcra-context-mcp)** - Fulcra Context MCP server for accessing your personal health, workouts, sleep, location, and more, all privately. Built around [Context by Fulcra](https://www.fulcradynamics.com/).
 - **[Gcore Cloud](https://github.com/G-Core/gcore-mcp-server)** - Gcore's Cloud Official MCP Server
 - **[GitHub](https://github.com/github/github-mcp-server)** - GitHub's official MCP Server
